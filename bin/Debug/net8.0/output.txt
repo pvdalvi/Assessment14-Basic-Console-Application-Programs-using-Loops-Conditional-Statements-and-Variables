@@ -1,0 +1,45 @@
+-- Task 5: Even Numbers --
+For Loop:
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+While Loop:
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+Do While Loop:
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+-- Task 4: Display Name 10 Times --
+1. Prajakta
+2. Prajakta
+3. Prajakta
+4. Prajakta
+5. Prajakta
+6. Prajakta
+7. Prajakta
+8. Prajakta
+9. Prajakta
+10. Prajakta
